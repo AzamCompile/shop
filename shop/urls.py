@@ -1,0 +1,1 @@
+from  django.urls import pathfrom . import viewsurlpatterns = [    path('', views.product_list, name='product_list'),    path('create-order/', views.create_order, name='create_order'),    path('order-success/', views.order_success, name='order_success'),    path('ordee/<int:pk>/', views.order_detail, name='order_detail'),]
